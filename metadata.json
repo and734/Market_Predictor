@@ -1,0 +1,5 @@
+{
+  "name": "Market Predictor",
+  "description": "An intelligent financial analysis tool powered by Gemini 2.5 Flash. Analyzes stocks and crypto using real-time Google Search grounding.",
+  "requestFramePermissions": []
+}
